@@ -1,16 +1,37 @@
-# 📊 Grade Book Database System
+# Grade Book Database Project
 
-A relational database system designed to manage courses, students, assignments, and grades efficiently. This project demonstrates core database concepts including schema design, relationships, constraints, and advanced SQL queries.
+## Authors
+
+Carlie Bosier, Shaniah Smith
 
 ---
 
-## 🚀 Project Overview
+## Project Overview
 
 The Grade Book Database provides a structured way to store and analyze academic data. It allows instructors to manage course information, track student performance, and calculate final grades automatically.
 
 ---
 
-## 🧱 Database Schema
+## How to Run
+
+1. Open MySQL Workbench (or any MySQL client).
+2. Open the file `GradeBookDatabase.sql`.
+3. Execute the entire script.
+
+**How to Run in Terminal**
+
+/usr/local/mysql/bin/mysql -u root -p < "GradeBookDatabase.sql"
+
+**The script will:**
+
+* Drop and recreate the database
+* Create all tables
+* Insert sample data
+* Run all required queries (Tasks 3–12)
+
+---
+
+## Database Schema
 
 The system consists of the following tables:
 
@@ -23,7 +44,7 @@ The system consists of the following tables:
 
 ---
 
-## 🔗 Key Relationships
+## Key Relationships
 
 - A **Course** has many **Grading Categories**
 - A **Grading Category** has many **Assignments**
@@ -32,7 +53,7 @@ The system consists of the following tables:
 
 ---
 
-## ⚙️ Features
+## Features
 
 - Structured relational database design  
 - Enforced data integrity using:
@@ -47,18 +68,7 @@ The system consists of the following tables:
 
 ---
 
-## 🧪 Example Functionality
-
-- View all students in a course  
-- Calculate average, highest, and lowest scores  
-- Generate full performance reports  
-- Compute final grades using category weights  
-- Apply grade curves with constraints  
-- Drop lowest assignment per category  
-
----
-
-## 📈 Final Grade Calculation
+## Final Grade Calculation
 
 Final grades are calculated using weighted categories:
 
@@ -69,45 +79,14 @@ Supports:
 
 ---
 
-## 🧠 Challenges
-
-- Designing correct relationships (PK/FK)  
-- Ensuring data integrity (constraints)  
-- Handling weighted grading correctly  
-- Writing complex SQL queries:
-  - Joins  
-  - Aggregations  
-  - Window functions  
-
----
-
-## 🔮 Future Improvements
-
-- Web-based user interface  
-- Student/instructor login system  
-- Real-time dashboards  
-- Data visualization (charts)  
-- Integration with learning platforms  
-
----
-
-## 🛠️ Technologies Used
+## Technologies Used
 
 - MySQL 8+  
 - SQL (DDL, DML, Advanced Queries)  
 
 ---
 
-## 📂 How to Run
-
-1. Open MySQL Workbench (or any SQL environment)  
-2. Run the script:
-   GradeBookDatabase.sql  
-3. Execute queries to view results and reports  
-
----
-
-## 🎥 Demo
+## Demo
 
 The project includes a live demo showing:
 - Data insertion  
@@ -117,13 +96,4 @@ The project includes a live demo showing:
 
 ---
 
-## 📌 Author
 
-Shaniah Smith and Carlie Bosier  
-Howard University – Computer Science  
-
----
-
-## ⭐ Acknowledgments
-
-This project was developed as part of a Database Systems course to demonstrate real-world database design and SQL skills.
